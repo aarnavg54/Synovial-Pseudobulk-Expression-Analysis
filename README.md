@@ -26,10 +26,6 @@ All screenshots use the synthetic example data in `example_data/`.
 
 ![Volcano plot](docs/images/volcano_plot.png)
 
-**GSVA: pathway enrichment scores**
-
-![GSVA pathway enrichment scores](docs/images/gsva_scores.png)
-
 **GSVA: pathway activity visualization**
 
 ![Pathway activity visualization](docs/images/pathway_activity.png)
