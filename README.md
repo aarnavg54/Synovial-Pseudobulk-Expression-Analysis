@@ -18,6 +18,22 @@ Upload a pseudobulk expression matrix plus sample metadata, then move through se
 
 App-wide: **Download All Progress** (zip of all results and plots), per-tab **Reset**, **Universal Reset**, and a memory-usage warning. See [`docs/TAB_GUIDE.md`](docs/TAB_GUIDE.md) for a walkthrough of each tab.
 
+## Screenshots
+
+All screenshots use the synthetic example data in `example_data/`.
+
+**Differential Expression: interactive volcano plot**
+
+![Volcano plot](docs/images/volcano_plot.png)
+
+**GSVA: pathway enrichment scores**
+
+![GSVA pathway enrichment scores](docs/images/gsva_scores.png)
+
+**GSVA: pathway activity visualization**
+
+![Pathway activity visualization](docs/images/pathway_activity.png)
+
 ## Quick start
 
 **Requirements:** R ≥ 4.2 (Bioconductor-compatible).
