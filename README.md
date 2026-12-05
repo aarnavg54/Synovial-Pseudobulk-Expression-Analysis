@@ -23,7 +23,7 @@ App-wide: **Download All Progress** (zip of all results and plots), per-tab **Re
 **Requirements:** R ≥ 4.2 (Bioconductor-compatible).
 
 ```bash
-git clone https://github.com/<your-username>/synovial-pseudobulk-shiny.git
+git clone https://github.com/aarnavg54/synovial-pseudobulk-shiny.git
 cd synovial-pseudobulk-shiny
 
 # 1. Install CRAN + Bioconductor dependencies
