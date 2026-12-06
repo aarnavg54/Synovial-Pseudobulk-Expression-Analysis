@@ -22,25 +22,28 @@ App-wide: **Download All Progress** (zip of all results and plots), per-tab **Re
 
 All screenshots use the synthetic example data in `example_data/`.
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/images/volcano_plot.png" width="420" alt="Differential Expression volcano plot"><br><b>Differential Expression: interactive volcano plot</b></td>
-    <td align="center"><img src="docs/images/pathway_activity.png" width="420" alt="GSVA pathway activity visualization"><br><b>GSVA: pathway activity visualization</b></td>
-  </tr>
-</table>
+**Differential Expression: interactive volcano plot**
+
+![Volcano plot](docs/images/volcano_plot.png)
+
+**GSVA: pathway activity visualization**
+
+![Pathway activity visualization](docs/images/pathway_activity.png)
 
 ## Tech stack
 
 <p>
-<img src="https://img.shields.io/badge/R%20Shiny-276DC3?style=for-the-badge&logo=r&logoColor=white" height="26">
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" height="26">
-<img src="https://img.shields.io/badge/Bioconductor-1A81C2?style=for-the-badge" height="26">
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" height="26">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="26">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="26">
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/R%20Shiny-276DC3?style=for-the-badge&logo=r&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/Bioconductor-1A81C2?style=for-the-badge" height="22">
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="22">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="22">
 </p>
 
-Core analysis packages: DESeq2, fgsea, clusterProfiler, GSVA, ggplot2, dplyr, DT.
+Core analysis packages: DESeq2, fgsea, clusterProfiler, GSVA, ggplot2, dplyr, DT, randomForest, e1071.
 
 ## Quick start
 
