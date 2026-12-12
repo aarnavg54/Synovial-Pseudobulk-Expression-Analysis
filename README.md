@@ -2,7 +2,7 @@
 
 An interactive R Shiny web app for exploring and analyzing **synovial biopsy pseudobulk RNA-seq data**, built during summer research in Dr. Winter's Macrophage Genomics Lab at Northwestern University.
 
-Upload a pseudobulk expression matrix plus sample metadata, then move through seven analysis tabs — from gene-level plots and statistics to differential expression, pathway enrichment, GSVA, and machine-learning classifiers — without writing any code.
+Upload a pseudobulk expression matrix plus sample metadata, then move through seven analysis tabs, from gene-level plots and statistics to differential expression, pathway enrichment, GSVA, and machine-learning classifiers, without writing any code.
 
 ## Features
 
