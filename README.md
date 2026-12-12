@@ -66,17 +66,17 @@ Rscript scripts/generate_example_data.R
 Rscript -e 'shiny::runApp()'
 ```
 
-To try the app immediately, upload `example_data/example_expression.csv` and `example_data/example_metadata.csv` on the **Data Setup** tab, keep the auto-detected `sample_id` / `cell_type` columns, and click **Lock & Load Data**. The example data is **synthetic** — it contains no patient data.
+To try the app immediately, upload `example_data/example_expression.csv` and `example_data/example_metadata.csv` on the **Data Setup** tab, keep the auto-detected `sample_id` / `cell_type` columns, and click **Lock & Load Data**. The example data is **synthetic**: it contains no patient data.
 
 ## Input data format
 
-**Expression CSV** — one row per gene, a `Gene` column, and one column per pseudobulk sample (raw counts):
+**Expression CSV**- one row per gene, a `Gene` column, and one column per pseudobulk sample (raw counts):
 
 | Gene | Patient01_Macrophage | Patient01_Fibroblast | … |
 |---|---|---|---|
 | TNF | 214 | 37 | … |
 
-**Metadata CSV** — one row per pseudobulk, with a sample-ID column, a cell-type column, and any grouping variables you want to analyze (e.g. treatment response, sex):
+**Metadata CSV**- one row per pseudobulk, with a sample-ID column, a cell-type column, and any grouping variables you want to analyze (e.g. treatment response, sex):
 
 | sample_id | cell_type | treatment_response |
 |---|---|---|
